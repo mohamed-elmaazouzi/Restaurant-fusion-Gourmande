@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réserver une Table | Fusion Gourmande</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="riad-theme">
+
+    <nav class="riad-nav">
+        <div class="nav-container">
+            <div class="logo-left">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="Logo Fusion Gourmande">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">ACCUEIL</a></li>
+                <li><a href="menu.html">RESTAURATION</a></li>
+                <li><a href="localisation.html">LOCALISATION</a></li>
+                <li><a href="reservation.html" class="gold-link">RÉSERVER</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="reservation-page-content">
+        <div class="section-title">
+            <div class="riad-divider">
+                <span class="line"></span><span class="symbol">♦</span><span class="line"></span>
+            </div>
+            <h2 style="font-family: 'Cinzel', serif; color: var(--riad-gold);">Réserver une Table</h2>
+            <p style="color: #777; margin-top: 10px;">Veuillez remplir le formulaire pour confirmer votre visite.</p>
+        </div>
+
+        <div class="reservation-card-riad">
+            <form id="res-form">
+                <div class="input-group">
+                    <label for="res-name">Nom Complet</label>
+                    <input type="text" id="res-name" placeholder="Votre nom" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Date de visite</label>
+                    <input type="date" required id="res-date">
+                </div>
+                
+                <div class="input-group">
+                    <label>Nombre de personnes</label>
+                    <input type="number" min="1" max="20" value="2" id="res-guests">
+                </div>
+
+                <div class="input-group">
+                    <label>Notes spéciales (optionnel)</label>
+                    <textarea id="res-notes" rows="3" style="width: 100%; padding: 10px; border: 1px solid #ddd; font-family: 'Montserrat', sans-serif; outline: none;" placeholder="Ex: Anniversaire, allergie..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-riad-gold">CONFIRMER LA RÉSERVATION</button>
+            </form>
+
+            <div id="confirmation-box" style="display:none; text-align: center; padding: 20px; border: 1px dashed var(--riad-gold); background: #fff;">
+                <h3 style="font-family: 'Cinzel', serif; color: var(--riad-gold); margin-bottom: 15px;">REÇU DE RÉSERVATION</h3>
+                <div id="conf-text" style="margin-bottom: 20px; font-size: 0.9rem; line-height: 1.8;"></div>
+                
+                <button onclick="window.print()" class="btn-riad-gold" style="width: auto; padding: 10px 25px;">
+                    📄 TÉLÉCHARGER LE REÇU (PDF)
+                </button>
+                
+                <p style="margin-top: 15px; font-size: 0.75rem; color: #888;">Presentez ce document à l'accueil du Riad.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="riad-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>📍 Souk Sebt Oulad Nemma, Maroc</p>
+                <p>📞 +212 523 00 00 00</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul class="footer-links" style="list-style: none;">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="localisation.html">Localisation</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 FUSION GOURMANDE - DIGITAL AGENCY PROJECT.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
